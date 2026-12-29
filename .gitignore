@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.scenario-data/
+data/
+exports/
+logs/
+export_test.csv
