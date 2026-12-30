@@ -190,7 +190,7 @@ echo $?
 **잘못된 명령어 입력 확인**
 
 ```bash
-python3 -m budget_app wrong-command
+python3 -m budget_app delete --id 없는ID
 echo $?
 ```
 
